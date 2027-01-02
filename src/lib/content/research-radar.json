@@ -1,5 +1,5 @@
 {
-  "lastCheckedAt": "2027-01-01T07:00:32.353118+00:00",
+  "lastCheckedAt": "2027-01-02T06:28:53.654544+00:00",
   "institutional": [
     {
       "id": "6dacd468baaf3dd21f2f3a704672e28a99c6c60081e6bef4b92b7e4520262794",
@@ -40,6 +40,30 @@
       "researchPriority": 26,
       "contentType": "Memo",
       "summaryBasis": "official_metadata",
+      "asmrCandidate": false,
+      "asmrReason": ""
+    },
+    {
+      "id": "bloomberg-odd-lots:8336609b-08ab-4c38-956a-b530012d52a6",
+      "title": "The Odd Lots 2026 AMA Episode",
+      "url": "https://omny.fm/shows/odd-lots/the-odd-lots-2026-ama-episode",
+      "sourceId": "bloomberg-odd-lots",
+      "publishedAt": "2027-01-01T09:00:00+00:00",
+      "detectedAt": "2027-01-02T06:28:27.601723+00:00",
+      "firstSeenAt": "2027-01-02T06:28:27.601723+00:00",
+      "excerpt": "It's our first episode of the new year and so, as has become tradition around here, we're spending it answering some of your questions! Odd Lots listeners have sent us their inquiries — and some even sent us video clips, which is a first for us — and we answered as many as we could. We talk about over-hyped topics, subjects we want to explore next year, AI doomsday scenarios, and much more. Read more: Singapore Reels From Cyberattacks as AI Raises the Threat Level SpaceX and Tesla Lose Anthropic",
+      "verification": {
+        "status": "UNVERIFIED",
+        "confidence": "LOW"
+      },
+      "topics": [],
+      "regions": [
+        "Global"
+      ],
+      "asiaRelevance": null,
+      "researchPriority": null,
+      "contentType": "Research Article",
+      "summaryBasis": "unavailable",
       "asmrCandidate": false,
       "asmrReason": ""
     },
@@ -7306,16 +7330,6 @@
       "detectedAt": "2026-10-23T01:02:37.918796+00:00",
       "excerpt": "Stronger fundamentals underpin Japan’s investment case. Improving profitability, better capital allocation and a shift away from deflation provide a firmer foundation for sustainable earnings growth.",
       "descriptionChecked": true
-    },
-    {
-      "id": "gavekal:https://research.gavekal.com/teaser/video-indonesias-identity-crisis",
-      "title": "Video: Indonesia's Identity Crisis",
-      "url": "https://research.gavekal.com/teaser/video-indonesias-identity-crisis",
-      "sourceId": "gavekal",
-      "publishedAt": null,
-      "detectedAt": "2026-10-23T01:02:37.918796+00:00",
-      "excerpt": "",
-      "descriptionChecked": true
     }
   ],
   "ssrn": [
@@ -7328,6 +7342,16 @@
         "Asset pricing"
       ],
       "abstract": "<div> Can the probability of exhausting financing capacity summarise the price of a shock to that capacity? I derive a marginal investor’s pricing kernel for a claim with no margin requirement of its own. In a Gaussian m"
+    },
+    {
+      "id": "10.2139/ssrn.7839299",
+      "title": "Portfolio Concentration and Geopolitical Reorientation: Disclosure-Aware Evidence from Cross-Border Holdings during 2010-2025",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7839299",
+      "indexedAt": "2027-01-01T00:00:00+00:00",
+      "topics": [
+        "Portfolio construction"
+      ],
+      "abstract": "A more concentrated international portfolio need not be a more politically aligned one. We examine this distinction using cross-border portfolio positions for 2010-2025, keeping reporting coverage separate from concentra"
     },
     {
       "id": "10.2139/ssrn.7830338",
@@ -8909,16 +8933,6 @@
         "Market microstructure"
       ],
       "abstract": "Early warning of market-wide liquidity stress requires models that remain reliable when stress episodes are rare and the data-generating process shifts across market regimes. We study daily early warning of U.S. equity-m"
-    },
-    {
-      "id": "10.2139/ssrn.7691029",
-      "title": "Autonomous Agentic Finance: AI Agents as On-chain Market Makers and Liquidity Providers",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7691029",
-      "indexedAt": "2026-11-17T00:00:00+00:00",
-      "topics": [
-        "Market microstructure"
-      ],
-      "abstract": "<span> <p><span>Automated market makers (AMMs) replace a central order book with a pricing function, but they do not remove the need for judgement. Someone still decides where to place liquidity, when to rebalance, which"
     }
   ],
   "github": [
@@ -8927,14 +8941,10 @@
       "name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 45102,
+      "stars": 45186,
       "createdAt": "2026-04-01T09:52:20Z",
-      "updatedAt": "2027-01-01T06:44:34Z",
+      "updatedAt": "2027-01-02T04:35:43Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 39030
-        },
         {
           "date": "2026-11-28",
           "stars": 39111
@@ -9066,23 +9076,23 @@
         {
           "date": "2027-01-01",
           "stars": 45102
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 45186
         }
       ],
-      "stars7d": 1570
+      "stars7d": 1415
     },
     {
       "id": "1427126014",
       "name": "Jakeschincariol/day-trader-skill",
       "url": "https://github.com/Jakeschincariol/day-trader-skill",
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-      "stars": 13998,
+      "stars": 14102,
       "createdAt": "2026-10-20T14:17:54Z",
       "updatedAt": "2026-10-20T14:18:00Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 9821
-        },
         {
           "date": "2026-11-28",
           "stars": 9936
@@ -9214,23 +9224,23 @@
         {
           "date": "2027-01-01",
           "stars": 13998
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 14102
         }
       ],
-      "stars7d": 739
+      "stars7d": 735
     },
     {
       "id": "1131513930",
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "stars": 79256,
+      "stars": 79304,
       "createdAt": "2026-01-10T06:43:20Z",
-      "updatedAt": "2027-01-01T03:29:04Z",
+      "updatedAt": "2027-01-01T13:09:12Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 74926
-        },
         {
           "date": "2026-11-28",
           "stars": 75073
@@ -9362,23 +9372,23 @@
         {
           "date": "2027-01-01",
           "stars": 79256
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 79304
         }
       ],
-      "stars7d": 533
+      "stars7d": 548
     },
     {
       "id": "287463830",
       "name": "microsoft/qlib",
       "url": "https://github.com/microsoft/qlib",
       "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL,",
-      "stars": 51802,
+      "stars": 51838,
       "createdAt": "2020-08-14T06:46:00Z",
       "updatedAt": "2026-12-09T12:44:03Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 50623
-        },
         {
           "date": "2026-11-28",
           "stars": 50644
@@ -9510,23 +9520,23 @@
         {
           "date": "2027-01-01",
           "stars": 51802
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 51838
         }
       ],
-      "stars7d": 396
+      "stars7d": 389
     },
     {
       "id": "323048702",
       "name": "openbq-org/OpenBB",
       "url": "https://github.com/openbq-org/OpenBB",
       "description": "Open Data Platform for analysts, quants and AI agents.",
-      "stars": 77302,
+      "stars": 77355,
       "createdAt": "2020-12-20T10:46:38Z",
       "updatedAt": "2026-11-29T20:31:11Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 75785
-        },
         {
           "date": "2026-11-28",
           "stars": 75810
@@ -9658,18 +9668,22 @@
         {
           "date": "2027-01-01",
           "stars": 77302
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 77355
         }
       ],
-      "stars7d": 363
+      "stars7d": 376
     },
     {
       "id": "1079356098",
       "name": "tradermonty/claude-trading-skills",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "stars": 11527,
+      "stars": 11557,
       "createdAt": "2025-10-19T16:37:29Z",
-      "updatedAt": "2027-01-01T05:49:26Z",
+      "updatedAt": "2027-01-01T20:11:09Z",
       "history": [
         {
           "date": "2026-12-24",
@@ -9706,23 +9720,23 @@
         {
           "date": "2027-01-01",
           "stars": 11527
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 11557
         }
       ],
-      "stars7d": 276
+      "stars7d": 283
     },
     {
       "id": "91629816",
       "name": "freqtrade/freqtrade",
       "url": "https://github.com/freqtrade/freqtrade",
       "description": "Free, open source crypto trading bot",
-      "stars": 58605,
+      "stars": 58637,
       "createdAt": "2017-05-17T23:48:53Z",
       "updatedAt": "2026-12-31T11:13:54Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 57321
-        },
         {
           "date": "2026-11-28",
           "stars": 57346
@@ -9854,23 +9868,23 @@
         {
           "date": "2027-01-01",
           "stars": 58605
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 58637
         }
       ],
-      "stars7d": 265
+      "stars7d": 264
     },
     {
       "id": "43425480",
       "name": "wilsonfreitas/awesome-quant",
       "url": "https://github.com/wilsonfreitas/awesome-quant",
       "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)",
-      "stars": 32002,
+      "stars": 32020,
       "createdAt": "2015-09-30T09:53:49Z",
-      "updatedAt": "2027-01-01T01:02:26Z",
+      "updatedAt": "2027-01-02T01:02:06Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 30950
-        },
         {
           "date": "2026-11-28",
           "stars": 30963
@@ -10002,23 +10016,23 @@
         {
           "date": "2027-01-01",
           "stars": 32002
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 32020
         }
       ],
-      "stars7d": 249
+      "stars7d": 233
     },
     {
       "id": "849406496",
       "name": "Fincept-Corporation/FinceptTerminal",
       "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
       "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
-      "stars": 35287,
+      "stars": 35316,
       "createdAt": "2024-08-29T14:38:08Z",
       "updatedAt": "2026-12-29T13:35:20Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 34265
-        },
         {
           "date": "2026-11-28",
           "stars": 34296
@@ -10150,23 +10164,23 @@
         {
           "date": "2027-01-01",
           "stars": 35287
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 35316
         }
       ],
-      "stars7d": 212
+      "stars7d": 222
     },
     {
       "id": "132754148",
       "name": "stefan-jansen/machine-learning-for-trading",
       "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
       "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
-      "stars": 22861,
+      "stars": 22931,
       "createdAt": "2018-05-09T12:33:08Z",
       "updatedAt": "2026-12-31T15:21:51Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 22087
-        },
         {
           "date": "2026-11-28",
           "stars": 22107
@@ -10298,523 +10312,23 @@
         {
           "date": "2027-01-01",
           "stars": 22861
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 22931
         }
       ],
-      "stars7d": 146
-    },
-    {
-      "id": "1502314263",
-      "name": "nekt0/free-trading-apis",
-      "url": "https://github.com/nekt0/free-trading-apis",
-      "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
-      "stars": 433,
-      "createdAt": "2026-12-18T16:54:16Z",
-      "updatedAt": "2026-12-24T22:21:26Z",
-      "history": [
-        {
-          "date": "2026-12-22",
-          "stars": 268
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 282
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 289
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 295
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 325
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 384
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 407
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 422
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 427
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 430
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 433
-        }
-      ],
-      "stars7d": 138
-    },
-    {
-      "id": "1235056479",
-      "name": "simonlin1212/a-stock-data",
-      "url": "https://github.com/simonlin1212/a-stock-data",
-      "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
-      "stars": 12915,
-      "createdAt": "2026-05-11T01:08:15Z",
-      "updatedAt": "2026-12-31T22:29:15Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 12050
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 12079
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 12101
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 12123
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 12168
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 12204
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 12235
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 12260
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 12285
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 12306
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 12316
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 12352
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 12430
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 12445
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 12449
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 12469
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 12488
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 12528
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 12550
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 12584
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 12601
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 12621
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 12634
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 12648
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 12724
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 12760
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 12782
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 12796
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 12810
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 12840
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 12870
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 12891
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 12901
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 12915
-        }
-      ],
-      "stars7d": 133
-    },
-    {
-      "id": "1124295269",
-      "name": "OpenByteInc/QuantDinger",
-      "url": "https://github.com/OpenByteInc/QuantDinger",
-      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-      "stars": 14781,
-      "createdAt": "2025-12-28T18:39:26Z",
-      "updatedAt": "2027-01-01T04:40:03Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 14013
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 14039
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 14069
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 14097
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 14137
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 14158
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 14191
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 14214
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 14237
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 14260
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 14268
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 14295
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 14312
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 14326
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 14342
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 14359
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 14378
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 14436
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 14457
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 14490
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 14512
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 14553
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 14575
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 14606
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 14617
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 14635
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 14657
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 14673
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 14694
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 14709
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 14734
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 14744
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 14761
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 14781
-        }
-      ],
-      "stars7d": 124
-    },
-    {
-      "id": "1273015953",
-      "name": "shy3130/tick-stock-panel",
-      "url": "https://github.com/shy3130/tick-stock-panel",
-      "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
-      "stars": 9467,
-      "createdAt": "2026-06-18T06:18:29Z",
-      "updatedAt": "2026-12-31T08:29:53Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 8342
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 8364
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 8390
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 8447
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 8527
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 8592
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 8634
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 8665
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 8734
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 8774
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 8798
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 8840
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 8883
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 8905
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 8918
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 8950
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 8986
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 9028
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 9039
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 9065
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 9129
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 9195
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 9240
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 9274
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 9310
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 9336
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 9350
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 9362
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 9381
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 9395
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 9409
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 9429
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 9450
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 9467
-        }
-      ],
-      "stars7d": 117
+      "stars7d": 204
     },
     {
       "id": "455982203",
       "name": "paperswithbacktest/awesome-systematic-trading",
       "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
       "description": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
-      "stars": 16821,
+      "stars": 16894,
       "createdAt": "2022-02-05T20:48:52Z",
       "updatedAt": "2026-12-31T07:58:49Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 15823
-        },
         {
           "date": "2026-11-28",
           "stars": 15857
@@ -10946,23 +10460,467 @@
         {
           "date": "2027-01-01",
           "stars": 16821
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 16894
         }
       ],
-      "stars7d": 111
+      "stars7d": 170
+    },
+    {
+      "id": "1124295269",
+      "name": "OpenByteInc/QuantDinger",
+      "url": "https://github.com/OpenByteInc/QuantDinger",
+      "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+      "stars": 14804,
+      "createdAt": "2025-12-28T18:39:26Z",
+      "updatedAt": "2027-01-01T18:15:19Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 14039
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 14069
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 14097
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 14137
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 14158
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 14191
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 14214
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 14237
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 14260
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 14268
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 14295
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 14312
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 14326
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 14342
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 14359
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 14378
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 14436
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 14457
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 14490
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 14512
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 14553
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 14575
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 14606
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 14617
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 14635
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 14657
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 14673
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 14694
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 14709
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 14734
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 14744
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 14761
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 14781
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 14804
+        }
+      ],
+      "stars7d": 131
+    },
+    {
+      "id": "1235056479",
+      "name": "simonlin1212/a-stock-data",
+      "url": "https://github.com/simonlin1212/a-stock-data",
+      "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources",
+      "stars": 12926,
+      "createdAt": "2026-05-11T01:08:15Z",
+      "updatedAt": "2026-12-31T22:29:15Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 12079
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 12101
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 12123
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 12168
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 12204
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 12235
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 12260
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 12285
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 12306
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 12316
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 12352
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 12430
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 12445
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 12449
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 12469
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 12488
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 12528
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 12550
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 12584
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 12601
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 12621
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 12634
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 12648
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 12724
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 12760
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 12782
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 12796
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 12810
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 12840
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 12870
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12891
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 12901
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 12915
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 12926
+        }
+      ],
+      "stars7d": 130
+    },
+    {
+      "id": "1273015953",
+      "name": "shy3130/tick-stock-panel",
+      "url": "https://github.com/shy3130/tick-stock-panel",
+      "description": "TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发",
+      "stars": 9489,
+      "createdAt": "2026-06-18T06:18:29Z",
+      "updatedAt": "2026-12-31T08:29:53Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 8364
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 8390
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8447
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 8527
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 8592
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 8634
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 8665
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 8734
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 8774
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 8798
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 8840
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 8883
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 8905
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 8918
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 8950
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 8986
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 9028
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 9039
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 9065
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 9129
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 9195
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 9240
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 9274
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 9310
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 9336
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 9350
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 9362
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 9381
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 9395
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 9409
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 9429
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 9450
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 9467
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 9489
+        }
+      ],
+      "stars7d": 127
     },
     {
       "id": "163788469",
       "name": "kernc/backtesting.py",
       "url": "https://github.com/kernc/backtesting.py",
       "description": "🔎 📈 🐍 💰 Backtest trading strategies in Python.",
-      "stars": 9589,
+      "stars": 9599,
       "createdAt": "2019-01-02T03:11:32Z",
       "updatedAt": "2026-08-05T12:39:16Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 9309
-        },
         {
           "date": "2026-11-28",
           "stars": 9307
@@ -11094,23 +11052,23 @@
         {
           "date": "2027-01-01",
           "stars": 9589
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 9599
         }
       ],
-      "stars7d": 109
+      "stars7d": 104
     },
     {
       "id": "110684325",
       "name": "polakowo/vectorbt",
       "url": "https://github.com/polakowo/vectorbt",
       "description": "The research engine that gives you an unfair advantage. Run thousands of trading ideas before others finish one.",
-      "stars": 10391,
+      "stars": 10402,
       "createdAt": "2017-11-14T11:56:32Z",
       "updatedAt": "2026-12-28T11:17:03Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 9963
-        },
         {
           "date": "2026-11-28",
           "stars": 9971
@@ -11242,23 +11200,23 @@
         {
           "date": "2027-01-01",
           "stars": 10391
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 10402
         }
       ],
-      "stars7d": 91
+      "stars7d": 90
     },
     {
       "id": "184420323",
       "name": "ranaroussi/quantstats",
       "url": "https://github.com/ranaroussi/quantstats",
       "description": "Portfolio analytics for quants, written in Python",
-      "stars": 8198,
+      "stars": 8209,
       "createdAt": "2019-05-01T13:29:29Z",
       "updatedAt": "2026-11-02T14:00:34Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 7921
-        },
         {
           "date": "2026-11-28",
           "stars": 7923
@@ -11390,23 +11348,23 @@
         {
           "date": "2027-01-01",
           "stars": 8198
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 8209
         }
       ],
-      "stars7d": 79
+      "stars7d": 88
     },
     {
       "id": "180137089",
       "name": "JerBouma/FinanceToolkit",
       "url": "https://github.com/JerBouma/FinanceToolkit",
       "description": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources, every formula written out and documented. Include",
-      "stars": 5744,
+      "stars": 5750,
       "createdAt": "2019-04-08T11:44:25Z",
-      "updatedAt": "2027-01-01T01:49:15Z",
+      "updatedAt": "2027-01-01T22:18:07Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5568
-        },
         {
           "date": "2026-11-28",
           "stars": 5572
@@ -11538,171 +11496,23 @@
         {
           "date": "2027-01-01",
           "stars": 5744
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 5750
         }
       ],
-      "stars7d": 72
-    },
-    {
-      "id": "616738094",
-      "name": "myhhub/stock",
-      "url": "https://github.com/myhhub/stock",
-      "description": "stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。",
-      "stars": 15796,
-      "createdAt": "2023-03-21T01:23:26Z",
-      "updatedAt": "2026-04-02T02:26:35Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 15373
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 15420
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 15443
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 15462
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 15487
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 15502
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 15505
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 15528
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 15541
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 15592
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 15609
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 15615
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 15625
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 15630
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 15639
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 15655
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 15664
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 15671
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 15674
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 15677
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 15680
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 15686
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 15695
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 15703
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 15706
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 15712
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 15725
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 15743
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 15749
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 15767
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 15773
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 15778
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 15785
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 15796
-        }
-      ],
-      "stars7d": 71
+      "stars7d": 68
     },
     {
       "id": "179163124",
       "name": "hummingbot/hummingbot",
       "url": "https://github.com/hummingbot/hummingbot",
       "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-      "stars": 21947,
+      "stars": 21955,
       "createdAt": "2019-04-02T21:41:52Z",
-      "updatedAt": "2026-12-30T14:07:41Z",
+      "updatedAt": "2027-01-01T22:41:18Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 21412
-        },
         {
           "date": "2026-11-28",
           "stars": 21420
@@ -11834,23 +11644,171 @@
         {
           "date": "2027-01-01",
           "stars": 21947
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 21955
         }
       ],
-      "stars7d": 69
+      "stars7d": 65
+    },
+    {
+      "id": "616738094",
+      "name": "myhhub/stock",
+      "url": "https://github.com/myhhub/stock",
+      "description": "stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。",
+      "stars": 15798,
+      "createdAt": "2023-03-21T01:23:26Z",
+      "updatedAt": "2026-04-02T02:26:35Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 15420
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 15443
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 15462
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 15487
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 15502
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 15505
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 15528
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 15541
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 15592
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 15609
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 15615
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 15625
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 15630
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 15639
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 15655
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 15664
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 15671
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 15674
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 15677
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 15680
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 15686
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 15695
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 15703
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 15706
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 15712
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 15725
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 15743
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 15749
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 15767
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 15773
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 15778
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 15785
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 15796
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 15798
+        }
+      ],
+      "stars7d": 55
     },
     {
       "id": "282653872",
       "name": "AI4Finance-Foundation/FinRL",
       "url": "https://github.com/AI4Finance-Foundation/FinRL",
       "description": "FinRL®: Financial Reinforcement Learning. 🔥",
-      "stars": 17438,
+      "stars": 17445,
       "createdAt": "2020-07-26T13:18:16Z",
-      "updatedAt": "2026-12-31T12:15:43Z",
+      "updatedAt": "2027-01-02T05:53:35Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 17191
-        },
         {
           "date": "2026-11-28",
           "stars": 17195
@@ -11982,615 +11940,23 @@
         {
           "date": "2027-01-01",
           "stars": 17438
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 17445
         }
       ],
-      "stars7d": 46
-    },
-    {
-      "id": "68619379",
-      "name": "bbfamily/abu",
-      "url": "https://github.com/bbfamily/abu",
-      "description": "阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构",
-      "stars": 19508,
-      "createdAt": "2016-09-19T15:31:53Z",
-      "updatedAt": "2026-10-16T11:32:48Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 19268
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 19272
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 19277
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 19289
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 19291
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 19318
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 19337
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 19348
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 19353
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 19359
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 19366
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 19371
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 19379
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 19384
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 19386
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 19392
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 19398
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 19408
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 19411
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 19413
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 19418
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 19428
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 19446
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 19450
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 19453
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 19458
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 19464
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 19466
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 19474
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 19476
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 19484
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 19488
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 19500
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 19508
-        }
-      ],
-      "stars7d": 44
-    },
-    {
-      "id": "135300551",
-      "name": "PyPortfolio/PyPortfolioOpt",
-      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
-      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
-      "stars": 6304,
-      "createdAt": "2018-05-29T13:30:30Z",
-      "updatedAt": "2026-07-07T21:18:14Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 6186
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 6187
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 6188
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 6190
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 6189
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 6196
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 6202
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 6204
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 6205
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 6213
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 6217
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 6218
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 6222
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 6224
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 6227
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 6229
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 6232
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 6235
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 6237
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 6240
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 6243
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 6244
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 6247
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 6249
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 6251
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 6258
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 6261
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 6264
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 6273
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 6278
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 6283
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 6290
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 6297
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 6304
-        }
-      ],
-      "stars7d": 43
-    },
-    {
-      "id": "244460835",
-      "name": "dcajasn/Riskfolio-Lib",
-      "url": "https://github.com/dcajasn/Riskfolio-Lib",
-      "description": "Portfolio Optimization in Python",
-      "stars": 4740,
-      "createdAt": "2020-03-02T19:49:06Z",
-      "updatedAt": "2026-12-26T00:30:12Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 4626
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 4627
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 4627
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 4631
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 4631
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 4636
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 4639
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 4642
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 4645
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 4649
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 4651
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 4652
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 4658
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 4660
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 4662
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 4664
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 4665
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 4665
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 4667
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 4676
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 4679
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 4679
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 4681
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 4684
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 4684
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 4690
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 4697
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 4707
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 4713
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 4720
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 4729
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 4731
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 4734
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 4740
-        }
-      ],
-      "stars7d": 43
-    },
-    {
-      "id": "731792488",
-      "name": "skfolio/skfolio",
-      "url": "https://github.com/skfolio/skfolio",
-      "description": "Python library for portfolio optimization and risk models, built on scikit-learn",
-      "stars": 2857,
-      "createdAt": "2023-12-14T22:24:42Z",
-      "updatedAt": "2027-01-01T01:07:51Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 2678
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 2678
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 2682
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 2686
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 2688
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 2693
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 2695
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 2701
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 2706
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 2710
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 2709
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 2715
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 2736
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 2750
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 2756
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 2764
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 2769
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 2777
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 2779
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 2786
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 2792
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 2798
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 2801
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 2804
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 2807
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 2812
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 2816
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 2820
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 2828
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 2837
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 2842
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 2844
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 2852
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 2857
-        }
-      ],
-      "stars7d": 41
+      "stars7d": 50
     },
     {
       "id": "127918080",
       "name": "je-suis-tm/quant-trading",
       "url": "https://github.com/je-suis-tm/quant-trading",
       "description": "Python quantitative trading strategies including VIX Calculator, Pattern Recognition, Commodity Trading Advisor, Monte Carlo, Options Straddle, Shooting Star, London Breakout, Heikin-Ashi, Pair Trading, RSI, Bollinger Bands, Parabolic SAR, Dual Thrust, Awesome",
-      "stars": 11553,
+      "stars": 11562,
       "createdAt": "2018-04-03T14:08:14Z",
       "updatedAt": "2026-06-20T12:16:37Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 11351
-        },
         {
           "date": "2026-11-28",
           "stars": 11357
@@ -12722,171 +12088,615 @@
         {
           "date": "2027-01-01",
           "stars": 11553
-        }
-      ],
-      "stars7d": 39
-    },
-    {
-      "id": "528898425",
-      "name": "nkaz001/hftbacktest",
-      "url": "https://github.com/nkaz001/hftbacktest",
-      "description": "Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading",
-      "stars": 5306,
-      "createdAt": "2022-08-25T14:56:36Z",
-      "updatedAt": "2025-12-23T15:57:58Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5148
         },
         {
+          "date": "2027-01-02",
+          "stars": 11562
+        }
+      ],
+      "stars7d": 48
+    },
+    {
+      "id": "68619379",
+      "name": "bbfamily/abu",
+      "url": "https://github.com/bbfamily/abu",
+      "description": "阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构",
+      "stars": 19512,
+      "createdAt": "2016-09-19T15:31:53Z",
+      "updatedAt": "2026-10-16T11:32:48Z",
+      "history": [
+        {
           "date": "2026-11-28",
-          "stars": 5148
+          "stars": 19272
         },
         {
           "date": "2026-11-29",
-          "stars": 5151
+          "stars": 19277
         },
         {
           "date": "2026-11-30",
-          "stars": 5161
+          "stars": 19289
         },
         {
           "date": "2026-12-02",
-          "stars": 5169
+          "stars": 19291
         },
         {
           "date": "2026-12-03",
-          "stars": 5176
+          "stars": 19318
         },
         {
           "date": "2026-12-04",
-          "stars": 5182
+          "stars": 19337
         },
         {
           "date": "2026-12-05",
-          "stars": 5183
+          "stars": 19348
         },
         {
           "date": "2026-12-06",
-          "stars": 5188
+          "stars": 19353
         },
         {
           "date": "2026-12-07",
-          "stars": 5196
+          "stars": 19359
         },
         {
           "date": "2026-12-08",
-          "stars": 5201
+          "stars": 19366
         },
         {
           "date": "2026-12-09",
-          "stars": 5207
+          "stars": 19371
         },
         {
           "date": "2026-12-10",
-          "stars": 5214
+          "stars": 19379
         },
         {
           "date": "2026-12-11",
-          "stars": 5217
+          "stars": 19384
         },
         {
           "date": "2026-12-12",
-          "stars": 5220
+          "stars": 19386
         },
         {
           "date": "2026-12-13",
-          "stars": 5224
+          "stars": 19392
         },
         {
           "date": "2026-12-14",
-          "stars": 5226
+          "stars": 19398
         },
         {
           "date": "2026-12-16",
-          "stars": 5229
+          "stars": 19408
         },
         {
           "date": "2026-12-17",
-          "stars": 5232
+          "stars": 19411
         },
         {
           "date": "2026-12-18",
-          "stars": 5238
+          "stars": 19413
         },
         {
           "date": "2026-12-19",
-          "stars": 5243
+          "stars": 19418
         },
         {
           "date": "2026-12-20",
-          "stars": 5256
+          "stars": 19428
         },
         {
           "date": "2026-12-21",
-          "stars": 5260
+          "stars": 19446
         },
         {
           "date": "2026-12-22",
-          "stars": 5261
+          "stars": 19450
         },
         {
           "date": "2026-12-23",
-          "stars": 5265
+          "stars": 19453
         },
         {
           "date": "2026-12-24",
-          "stars": 5266
+          "stars": 19458
         },
         {
           "date": "2026-12-25",
-          "stars": 5271
+          "stars": 19464
         },
         {
           "date": "2026-12-26",
-          "stars": 5274
+          "stars": 19466
         },
         {
           "date": "2026-12-27",
-          "stars": 5282
+          "stars": 19474
         },
         {
           "date": "2026-12-28",
-          "stars": 5287
+          "stars": 19476
         },
         {
           "date": "2026-12-29",
-          "stars": 5291
+          "stars": 19484
         },
         {
           "date": "2026-12-30",
-          "stars": 5294
+          "stars": 19488
         },
         {
           "date": "2026-12-31",
-          "stars": 5299
+          "stars": 19500
         },
         {
           "date": "2027-01-01",
-          "stars": 5306
+          "stars": 19508
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 19512
         }
       ],
-      "stars7d": 35
+      "stars7d": 46
+    },
+    {
+      "id": "135300551",
+      "name": "PyPortfolio/PyPortfolioOpt",
+      "url": "https://github.com/PyPortfolio/PyPortfolioOpt",
+      "description": "Financial portfolio optimization in python, including classical efficient frontier, Black-Litterman, Hierarchical Risk Parity",
+      "stars": 6307,
+      "createdAt": "2018-05-29T13:30:30Z",
+      "updatedAt": "2026-07-07T21:18:14Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 6187
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 6188
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 6190
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 6189
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 6196
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 6202
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 6204
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 6205
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 6213
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 6217
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 6218
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 6222
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 6224
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 6227
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 6229
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 6232
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 6235
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 6237
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 6240
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 6243
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 6244
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 6247
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 6249
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 6251
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 6258
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 6261
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 6264
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 6273
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 6278
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 6283
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6290
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 6297
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 6304
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 6307
+        }
+      ],
+      "stars7d": 43
+    },
+    {
+      "id": "731792488",
+      "name": "skfolio/skfolio",
+      "url": "https://github.com/skfolio/skfolio",
+      "description": "Python library for portfolio optimization and risk models, built on scikit-learn",
+      "stars": 2861,
+      "createdAt": "2023-12-14T22:24:42Z",
+      "updatedAt": "2027-01-01T23:46:34Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 2678
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 2682
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 2686
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 2688
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 2693
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 2695
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 2701
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 2706
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 2710
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 2709
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 2715
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 2736
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 2756
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 2764
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 2769
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 2777
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 2779
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 2786
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 2792
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 2798
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 2801
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 2804
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 2807
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 2812
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 2816
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 2820
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 2828
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 2837
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 2842
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2844
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 2852
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 2857
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 2861
+        }
+      ],
+      "stars7d": 41
+    },
+    {
+      "id": "244460835",
+      "name": "dcajasn/Riskfolio-Lib",
+      "url": "https://github.com/dcajasn/Riskfolio-Lib",
+      "description": "Portfolio Optimization in Python",
+      "stars": 4745,
+      "createdAt": "2020-03-02T19:49:06Z",
+      "updatedAt": "2026-12-26T00:30:12Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 4627
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 4627
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4631
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 4631
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 4636
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 4639
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 4642
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 4645
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 4649
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 4651
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 4652
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 4658
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 4660
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 4662
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 4664
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 4665
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 4665
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 4667
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 4676
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 4679
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 4679
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 4681
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 4684
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 4684
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 4690
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 4697
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 4707
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 4713
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 4720
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 4729
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4731
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 4734
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 4740
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 4745
+        }
+      ],
+      "stars7d": 38
     },
     {
       "id": "27703983",
       "name": "StockSharp/StockSharp",
       "url": "https://github.com/StockSharp/StockSharp",
       "description": "Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).",
-      "stars": 11340,
+      "stars": 11348,
       "createdAt": "2014-12-08T07:53:44Z",
-      "updatedAt": "2027-01-01T05:47:37Z",
+      "updatedAt": "2027-01-02T06:14:10Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 11165
-        },
         {
           "date": "2026-11-28",
           "stars": 11171
@@ -13018,467 +12828,171 @@
         {
           "date": "2027-01-01",
           "stars": 11340
-        }
-      ],
-      "stars7d": 29
-    },
-    {
-      "id": "179451497",
-      "name": "zvtvz/zvt",
-      "url": "https://github.com/zvtvz/zvt",
-      "description": "modular quant framework.",
-      "stars": 4386,
-      "createdAt": "2019-04-04T08:06:57Z",
-      "updatedAt": "2026-07-01T09:42:05Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 4342
         },
         {
+          "date": "2027-01-02",
+          "stars": 11348
+        }
+      ],
+      "stars7d": 34
+    },
+    {
+      "id": "528898425",
+      "name": "nkaz001/hftbacktest",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "description": "Free, open source, a high frequency trading and market making backtesting and trading bot, which accounts for limit orders, queue positions, and latencies, utilizing full tick data for trades and order books(Level-2 and Level-3), with real-world crypto trading",
+      "stars": 5306,
+      "createdAt": "2022-08-25T14:56:36Z",
+      "updatedAt": "2025-12-23T15:57:58Z",
+      "history": [
+        {
           "date": "2026-11-28",
-          "stars": 4342
+          "stars": 5148
         },
         {
           "date": "2026-11-29",
-          "stars": 4345
+          "stars": 5151
         },
         {
           "date": "2026-11-30",
-          "stars": 4346
+          "stars": 5161
         },
         {
           "date": "2026-12-02",
-          "stars": 4345
+          "stars": 5169
         },
         {
           "date": "2026-12-03",
-          "stars": 4344
+          "stars": 5176
         },
         {
           "date": "2026-12-04",
-          "stars": 4346
+          "stars": 5182
         },
         {
           "date": "2026-12-05",
-          "stars": 4346
+          "stars": 5183
         },
         {
           "date": "2026-12-06",
-          "stars": 4346
+          "stars": 5188
         },
         {
           "date": "2026-12-07",
-          "stars": 4347
+          "stars": 5196
         },
         {
           "date": "2026-12-08",
-          "stars": 4347
+          "stars": 5201
         },
         {
           "date": "2026-12-09",
-          "stars": 4348
+          "stars": 5207
         },
         {
           "date": "2026-12-10",
-          "stars": 4349
+          "stars": 5214
         },
         {
           "date": "2026-12-11",
-          "stars": 4349
+          "stars": 5217
         },
         {
           "date": "2026-12-12",
-          "stars": 4349
+          "stars": 5220
         },
         {
           "date": "2026-12-13",
-          "stars": 4351
+          "stars": 5224
         },
         {
           "date": "2026-12-14",
-          "stars": 4351
+          "stars": 5226
         },
         {
           "date": "2026-12-16",
-          "stars": 4351
+          "stars": 5229
         },
         {
           "date": "2026-12-17",
-          "stars": 4350
+          "stars": 5232
         },
         {
           "date": "2026-12-18",
-          "stars": 4350
+          "stars": 5238
         },
         {
           "date": "2026-12-19",
-          "stars": 4352
+          "stars": 5243
         },
         {
           "date": "2026-12-20",
-          "stars": 4350
+          "stars": 5256
         },
         {
           "date": "2026-12-21",
-          "stars": 4352
+          "stars": 5260
         },
         {
           "date": "2026-12-22",
-          "stars": 4352
+          "stars": 5261
         },
         {
           "date": "2026-12-23",
-          "stars": 4353
+          "stars": 5265
         },
         {
           "date": "2026-12-24",
-          "stars": 4356
+          "stars": 5266
         },
         {
           "date": "2026-12-25",
-          "stars": 4357
+          "stars": 5271
         },
         {
           "date": "2026-12-26",
-          "stars": 4359
+          "stars": 5274
         },
         {
           "date": "2026-12-27",
-          "stars": 4361
+          "stars": 5282
         },
         {
           "date": "2026-12-28",
-          "stars": 4384
+          "stars": 5287
         },
         {
           "date": "2026-12-29",
-          "stars": 4387
+          "stars": 5291
         },
         {
           "date": "2026-12-30",
-          "stars": 4387
+          "stars": 5294
         },
         {
           "date": "2026-12-31",
-          "stars": 4386
+          "stars": 5299
         },
         {
           "date": "2027-01-01",
-          "stars": 4386
+          "stars": 5306
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 5306
         }
       ],
-      "stars7d": 29
-    },
-    {
-      "id": "3810626",
-      "name": "TA-Lib/ta-lib-python",
-      "url": "https://github.com/TA-Lib/ta-lib-python",
-      "description": "Python wrapper for TA-Lib (http://ta-lib.org/).",
-      "stars": 12599,
-      "createdAt": "2012-03-23T17:14:15Z",
-      "updatedAt": "2026-12-30T02:12:58Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 12435
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 12437
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 12446
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 12450
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 12450
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 12455
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 12457
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 12464
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 12471
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 12477
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 12480
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 12485
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 12500
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 12515
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 12520
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 12523
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 12527
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 12532
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 12538
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 12544
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 12548
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 12555
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 12557
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 12559
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 12563
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 12570
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 12572
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 12576
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 12580
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 12584
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 12588
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 12592
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 12594
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 12599
-        }
-      ],
-      "stars7d": 27
-    },
-    {
-      "id": "156847937",
-      "name": "jesse-ai/jesse",
-      "url": "https://github.com/jesse-ai/jesse",
-      "description": "An advanced trading bot written in Python",
-      "stars": 8969,
-      "createdAt": "2018-11-09T10:38:44Z",
-      "updatedAt": "2026-12-29T18:56:57Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 8839
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 8842
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 8846
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 8851
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 8853
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 8860
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 8862
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 8875
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 8878
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 8884
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 8887
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 8888
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 8894
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 8896
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 8898
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 8904
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 8909
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 8913
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 8917
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 8918
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 8921
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 8925
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 8929
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 8931
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 8937
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 8940
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 8944
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 8947
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 8950
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 8957
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 8963
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 8966
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 8968
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 8969
-        }
-      ],
-      "stars7d": 25
+      "stars7d": 32
     },
     {
       "id": "29050338",
       "name": "mementum/backtrader",
       "url": "https://github.com/mementum/backtrader",
       "description": "Python Backtesting library for trading strategies",
-      "stars": 23998,
+      "stars": 24008,
       "createdAt": "2015-01-10T07:14:52Z",
       "updatedAt": "2024-08-19T17:47:36Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 23817
-        },
         {
           "date": "2026-11-28",
           "stars": 23827
@@ -13610,23 +13124,467 @@
         {
           "date": "2027-01-01",
           "stars": 23998
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 24008
         }
       ],
-      "stars7d": 23
+      "stars7d": 30
+    },
+    {
+      "id": "3810626",
+      "name": "TA-Lib/ta-lib-python",
+      "url": "https://github.com/TA-Lib/ta-lib-python",
+      "description": "Python wrapper for TA-Lib (http://ta-lib.org/).",
+      "stars": 12603,
+      "createdAt": "2012-03-23T17:14:15Z",
+      "updatedAt": "2026-12-30T02:12:58Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 12437
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 12446
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 12450
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 12450
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 12455
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 12457
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 12464
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 12471
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 12477
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 12480
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 12485
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 12500
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 12515
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 12520
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 12523
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 12527
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 12532
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 12538
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 12544
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 12548
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 12555
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 12557
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 12559
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 12563
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 12570
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 12572
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 12576
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 12580
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 12584
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 12588
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12592
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 12594
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 12599
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 12603
+        }
+      ],
+      "stars7d": 27
+    },
+    {
+      "id": "179451497",
+      "name": "zvtvz/zvt",
+      "url": "https://github.com/zvtvz/zvt",
+      "description": "modular quant framework.",
+      "stars": 4386,
+      "createdAt": "2019-04-04T08:06:57Z",
+      "updatedAt": "2026-07-01T09:42:05Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 4342
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 4345
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 4346
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 4345
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 4344
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 4346
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 4346
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 4346
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 4347
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 4347
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 4348
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 4349
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 4349
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 4349
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 4351
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 4351
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 4351
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 4350
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 4350
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 4352
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 4350
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 4352
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 4352
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 4353
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 4356
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 4357
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 4359
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 4361
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 4384
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 4387
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4387
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 4386
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 4386
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 4386
+        }
+      ],
+      "stars7d": 27
+    },
+    {
+      "id": "156847937",
+      "name": "jesse-ai/jesse",
+      "url": "https://github.com/jesse-ai/jesse",
+      "description": "An advanced trading bot written in Python",
+      "stars": 8971,
+      "createdAt": "2018-11-09T10:38:44Z",
+      "updatedAt": "2026-12-29T18:56:57Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 8842
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 8846
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8851
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 8853
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 8860
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 8862
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 8875
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 8878
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 8884
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 8887
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 8888
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 8894
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 8896
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 8898
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 8904
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 8909
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 8913
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 8917
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 8918
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 8921
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 8925
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 8929
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 8931
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 8937
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 8940
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 8944
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 8947
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 8950
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 8957
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 8963
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 8966
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 8968
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 8969
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 8971
+        }
+      ],
+      "stars7d": 24
     },
     {
       "id": "437352558",
       "name": "wangzhe3224/awesome-systematic-trading",
       "url": "https://github.com/wangzhe3224/awesome-systematic-trading",
       "description": "A curated list of insanely awesome libraries, packages and resources for systematic trading. Crypto, Stock, Futures, Options, CFDs, FX, and more | 量化交易 | 量化投资",
-      "stars": 5600,
+      "stars": 5606,
       "createdAt": "2021-12-11T17:57:13Z",
       "updatedAt": "2026-12-19T22:05:00Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5423
-        },
         {
           "date": "2026-11-28",
           "stars": 5424
@@ -13758,23 +13716,23 @@
         {
           "date": "2027-01-01",
           "stars": 5600
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 5606
         }
       ],
-      "stars7d": 20
+      "stars7d": 22
     },
     {
       "id": "1232995828",
       "name": "hello245m/free-stockdb",
       "url": "https://github.com/hello245m/free-stockdb",
       "description": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。",
-      "stars": 3340,
+      "stars": 3344,
       "createdAt": "2026-05-08T13:34:17Z",
       "updatedAt": "2026-12-16T08:43:38Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 3206
-        },
         {
           "date": "2026-11-28",
           "stars": 3210
@@ -13906,319 +13864,23 @@
         {
           "date": "2027-01-01",
           "stars": 3340
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 3344
         }
       ],
-      "stars7d": 16
-    },
-    {
-      "id": "201978761",
-      "name": "Superalgos/Superalgos",
-      "url": "https://github.com/Superalgos/Superalgos",
-      "description": "Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server cr",
-      "stars": 5887,
-      "createdAt": "2019-08-12T17:34:43Z",
-      "updatedAt": "2026-12-31T13:32:19Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5827
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 5828
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 5827
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 5830
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 5832
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 5833
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 5836
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 5834
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 5835
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 5838
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 5841
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 5841
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 5846
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 5850
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 5851
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 5851
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 5853
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 5852
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 5853
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 5857
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 5860
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 5862
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 5862
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 5865
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 5867
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 5868
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 5872
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 5874
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 5875
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 5878
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 5880
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 5883
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 5885
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 5887
-        }
-      ],
-      "stars7d": 15
-    },
-    {
-      "id": "5103141",
-      "name": "fasiondog/hikyuu",
-      "url": "https://github.com/fasiondog/hikyuu",
-      "description": "An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting",
-      "stars": 3901,
-      "createdAt": "2012-07-18T23:21:42Z",
-      "updatedAt": "2026-12-31T21:24:16Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 3780
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 3793
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 3796
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 3796
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 3801
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 3804
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 3807
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 3809
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 3810
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 3812
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 3814
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 3817
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 3820
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 3822
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 3825
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 3824
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 3827
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 3832
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 3843
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 3865
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 3876
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 3877
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 3880
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 3882
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 3883
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 3884
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 3886
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 3887
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 3890
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 3892
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 3894
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 3896
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 3897
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 3901
-        }
-      ],
-      "stars7d": 15
+      "stars7d": 19
     },
     {
       "id": "78590085",
       "name": "cvxgrp/cvxportfolio",
       "url": "https://github.com/cvxgrp/cvxportfolio",
       "description": "Portfolio optimization and back-testing.",
-      "stars": 1358,
+      "stars": 1359,
       "createdAt": "2017-01-11T01:16:16Z",
       "updatedAt": "2026-04-27T14:11:17Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 1327
-        },
         {
           "date": "2026-11-28",
           "stars": 1327
@@ -14350,9 +14012,309 @@
         {
           "date": "2027-01-01",
           "stars": 1358
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1359
         }
       ],
       "stars7d": 15
+    },
+    {
+      "id": "201978761",
+      "name": "Superalgos/Superalgos",
+      "url": "https://github.com/Superalgos/Superalgos",
+      "description": "Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server cr",
+      "stars": 5888,
+      "createdAt": "2019-08-12T17:34:43Z",
+      "updatedAt": "2026-12-31T13:32:19Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 5828
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 5827
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 5830
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 5832
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 5833
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 5836
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 5834
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 5835
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 5838
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 5841
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 5841
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 5846
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 5850
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 5851
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 5851
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 5853
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 5852
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 5853
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 5857
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 5860
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 5862
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 5862
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 5865
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 5867
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 5868
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 5872
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 5874
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 5875
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 5878
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 5880
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 5883
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 5885
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 5887
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 5888
+        }
+      ],
+      "stars7d": 14
+    },
+    {
+      "id": "5103141",
+      "name": "fasiondog/hikyuu",
+      "url": "https://github.com/fasiondog/hikyuu",
+      "description": "An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting",
+      "stars": 3900,
+      "createdAt": "2012-07-18T23:21:42Z",
+      "updatedAt": "2027-01-01T13:27:21Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 3793
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 3796
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 3796
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 3801
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 3804
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 3807
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 3809
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 3810
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 3812
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 3814
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 3817
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 3820
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 3822
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 3825
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 3824
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 3827
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 3832
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 3843
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 3865
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 3876
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 3877
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 3880
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 3882
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 3883
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 3884
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 3886
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 3887
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 3890
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 3892
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 3894
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3896
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 3897
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 3901
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 3900
+        }
+      ],
+      "stars7d": 13
     },
     {
       "id": "19257422",
@@ -14361,12 +14323,8 @@
       "description": "QuestDB is a high performance, open-source, time-series database",
       "stars": 17631,
       "createdAt": "2014-04-28T23:29:15Z",
-      "updatedAt": "2027-01-01T00:07:29Z",
+      "updatedAt": "2027-01-02T03:46:49Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 17553
-        },
         {
           "date": "2026-11-28",
           "stars": 17555
@@ -14498,23 +14456,23 @@
         {
           "date": "2027-01-01",
           "stars": 17631
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 17631
         }
       ],
-      "stars7d": 13
+      "stars7d": 12
     },
     {
       "id": "6297520",
       "name": "quantopian/zipline",
       "url": "https://github.com/quantopian/zipline",
       "description": "Zipline, a Pythonic Algorithmic Trading Library",
-      "stars": 20355,
+      "stars": 20358,
       "createdAt": "2012-10-19T15:50:29Z",
       "updatedAt": "2024-02-13T08:02:51Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 20271
-        },
         {
           "date": "2026-11-28",
           "stars": 20276
@@ -14646,171 +14604,23 @@
         {
           "date": "2027-01-01",
           "stars": 20355
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 20358
         }
       ],
       "stars7d": 11
-    },
-    {
-      "id": "569509049",
-      "name": "UFund-Me/Qbot",
-      "url": "https://github.com/UFund-Me/Qbot",
-      "description": "[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot ✨ :news: qbot-mini: https://github.com/Charmve/iQuant",
-      "stars": 18975,
-      "createdAt": "2022-11-23T01:37:43Z",
-      "updatedAt": "2026-03-11T12:16:42Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 18875
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 18877
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 18882
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 18885
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 18895
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 18901
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 18904
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 18903
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 18906
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 18909
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 18914
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 18916
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 18922
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 18923
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 18924
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 18926
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 18928
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 18931
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 18933
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 18932
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 18940
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 18943
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 18946
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 18950
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 18953
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 18957
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 18965
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 18971
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 18974
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 18977
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 18978
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 18977
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 18977
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 18975
-        }
-      ],
-      "stars7d": 10
     },
     {
       "id": "156283359",
       "name": "grananqvist/Awesome-Quant-Machine-Learning-Trading",
       "url": "https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading",
       "description": "Quant/Algorithm trading resources with an emphasis on Machine Learning",
-      "stars": 4198,
+      "stars": 4200,
       "createdAt": "2018-11-05T21:09:06Z",
       "updatedAt": "2025-05-21T20:41:58Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 4157
-        },
         {
           "date": "2026-11-28",
           "stars": 4157
@@ -14942,23 +14752,23 @@
         {
           "date": "2027-01-01",
           "stars": 4198
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 4200
         }
       ],
-      "stars7d": 9
+      "stars7d": 11
     },
     {
       "id": "589385734",
       "name": "edtechre/pybroker",
       "url": "https://github.com/edtechre/pybroker",
       "description": "Algorithmic Trading in Python with Machine Learning",
-      "stars": 3762,
+      "stars": 3764,
       "createdAt": "2023-01-16T01:11:52Z",
       "updatedAt": "2026-12-30T21:57:42Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 3729
-        },
         {
           "date": "2026-11-28",
           "stars": 3730
@@ -15090,23 +14900,23 @@
         {
           "date": "2027-01-01",
           "stars": 3762
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 3764
         }
       ],
-      "stars7d": 9
+      "stars7d": 10
     },
     {
       "id": "1169524736",
       "name": "YichengYang-Ethan/oracle3-prediction-market-agent",
       "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
       "description": "Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trades them live on Kalshi, Polymarket and Solana, or on paper, under pre-trade risk limits. 13 MCP tools, ",
-      "stars": 656,
+      "stars": 658,
       "createdAt": "2026-02-28T20:20:18Z",
       "updatedAt": "2026-12-22T00:50:02Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 573
-        },
         {
           "date": "2026-11-28",
           "stars": 573
@@ -15238,171 +15048,23 @@
         {
           "date": "2027-01-01",
           "stars": 656
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 658
         }
       ],
       "stars7d": 9
-    },
-    {
-      "id": "177023075",
-      "name": "firmai/financial-machine-learning",
-      "url": "https://github.com/firmai/financial-machine-learning",
-      "description": "A curated list of practical financial machine learning tools and applications.",
-      "stars": 8881,
-      "createdAt": "2019-03-21T21:00:35Z",
-      "updatedAt": "2025-01-03T01:27:50Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 8846
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 8847
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 8848
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 8849
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 8851
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 8852
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 8854
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 8858
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 8859
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 8860
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 8860
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 8862
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 8862
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 8861
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 8861
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 8862
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 8863
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 8866
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 8867
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 8868
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 8869
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 8870
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 8870
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 8870
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 8873
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 8873
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 8875
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 8876
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 8877
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 8876
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 8880
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 8881
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 8880
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 8881
-        }
-      ],
-      "stars7d": 6
     },
     {
       "id": "293687812",
       "name": "tradytics/eiten",
       "url": "https://github.com/tradytics/eiten",
       "description": "Statistical and Algorithmic Investing Strategies for Everyone",
-      "stars": 3350,
+      "stars": 3351,
       "createdAt": "2020-09-08T03:09:46Z",
       "updatedAt": "2026-12-12T02:26:34Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 3332
-        },
         {
           "date": "2026-11-28",
           "stars": 3332
@@ -15534,23 +15196,171 @@
         {
           "date": "2027-01-01",
           "stars": 3350
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 3351
         }
       ],
-      "stars7d": 5
+      "stars7d": 8
+    },
+    {
+      "id": "177023075",
+      "name": "firmai/financial-machine-learning",
+      "url": "https://github.com/firmai/financial-machine-learning",
+      "description": "A curated list of practical financial machine learning tools and applications.",
+      "stars": 8882,
+      "createdAt": "2019-03-21T21:00:35Z",
+      "updatedAt": "2025-01-03T01:27:50Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 8847
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 8848
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 8849
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 8851
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 8852
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 8854
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 8858
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 8859
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 8860
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 8860
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 8862
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 8862
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 8861
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 8861
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 8862
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 8863
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 8866
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 8867
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 8868
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 8869
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 8870
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 8870
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 8870
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 8873
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 8873
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 8875
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 8876
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 8877
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 8876
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 8880
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 8881
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 8880
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 8881
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 8882
+        }
+      ],
+      "stars7d": 6
     },
     {
       "id": "1171009732",
       "name": "DegenSugarBoo/OpenBook",
       "url": "https://github.com/DegenSugarBoo/OpenBook",
       "description": "Real-time Crypto Futures depth heatmap in Rust (egui/eframe) with live order flow and trade tape.",
-      "stars": 229,
+      "stars": 230,
       "createdAt": "2026-03-02T19:20:02Z",
       "updatedAt": "2026-12-01T09:07:03Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 196
-        },
         {
           "date": "2026-11-28",
           "stars": 195
@@ -15682,9 +15492,13 @@
         {
           "date": "2027-01-01",
           "stars": 229
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 230
         }
       ],
-      "stars7d": 5
+      "stars7d": 6
     },
     {
       "id": "538784585",
@@ -15695,10 +15509,6 @@
       "createdAt": "2022-09-20T02:52:30Z",
       "updatedAt": "2026-12-05T15:01:24Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 1228
-        },
         {
           "date": "2026-11-28",
           "stars": 1227
@@ -15830,763 +15640,171 @@
         {
           "date": "2027-01-01",
           "stars": 1244
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1244
         }
       ],
       "stars7d": 4
     },
     {
-      "id": "170544934",
-      "name": "hudson-and-thames/mlfinlab",
-      "url": "https://github.com/hudson-and-thames/mlfinlab",
-      "description": "MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools.",
-      "stars": 4996,
-      "createdAt": "2019-02-13T16:57:25Z",
-      "updatedAt": "2023-10-02T03:05:19Z",
+      "id": "569509049",
+      "name": "UFund-Me/Qbot",
+      "url": "https://github.com/UFund-Me/Qbot",
+      "description": "[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs: https://ufund-me.github.io/Qbot ✨ :news: qbot-mini: https://github.com/Charmve/iQuant",
+      "stars": 18974,
+      "createdAt": "2022-11-23T01:37:43Z",
+      "updatedAt": "2026-03-11T12:16:42Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 4980
-        },
-        {
           "date": "2026-11-28",
-          "stars": 4980
+          "stars": 18877
         },
         {
           "date": "2026-11-29",
-          "stars": 4979
+          "stars": 18882
         },
         {
           "date": "2026-11-30",
-          "stars": 4981
+          "stars": 18885
         },
         {
           "date": "2026-12-02",
-          "stars": 4983
+          "stars": 18895
         },
         {
           "date": "2026-12-03",
-          "stars": 4984
+          "stars": 18901
         },
         {
           "date": "2026-12-04",
-          "stars": 4984
+          "stars": 18904
         },
         {
           "date": "2026-12-05",
-          "stars": 4983
+          "stars": 18903
         },
         {
           "date": "2026-12-06",
-          "stars": 4983
+          "stars": 18906
         },
         {
           "date": "2026-12-07",
-          "stars": 4985
+          "stars": 18909
         },
         {
           "date": "2026-12-08",
-          "stars": 4985
+          "stars": 18914
         },
         {
           "date": "2026-12-09",
-          "stars": 4986
+          "stars": 18916
         },
         {
           "date": "2026-12-10",
-          "stars": 4986
+          "stars": 18922
         },
         {
           "date": "2026-12-11",
-          "stars": 4986
+          "stars": 18923
         },
         {
           "date": "2026-12-12",
-          "stars": 4985
+          "stars": 18924
         },
         {
           "date": "2026-12-13",
-          "stars": 4987
+          "stars": 18926
         },
         {
           "date": "2026-12-14",
-          "stars": 4988
+          "stars": 18928
         },
         {
           "date": "2026-12-16",
-          "stars": 4987
+          "stars": 18931
         },
         {
           "date": "2026-12-17",
-          "stars": 4987
+          "stars": 18933
         },
         {
           "date": "2026-12-18",
-          "stars": 4988
+          "stars": 18932
         },
         {
           "date": "2026-12-19",
-          "stars": 4989
+          "stars": 18940
         },
         {
           "date": "2026-12-20",
-          "stars": 4989
+          "stars": 18943
         },
         {
           "date": "2026-12-21",
-          "stars": 4990
+          "stars": 18946
         },
         {
           "date": "2026-12-22",
-          "stars": 4991
+          "stars": 18950
         },
         {
           "date": "2026-12-23",
-          "stars": 4992
+          "stars": 18953
         },
         {
           "date": "2026-12-24",
-          "stars": 4992
+          "stars": 18957
         },
         {
           "date": "2026-12-25",
-          "stars": 4993
+          "stars": 18965
         },
         {
           "date": "2026-12-26",
-          "stars": 4993
+          "stars": 18971
         },
         {
           "date": "2026-12-27",
-          "stars": 4994
+          "stars": 18974
         },
         {
           "date": "2026-12-28",
-          "stars": 4995
+          "stars": 18977
         },
         {
           "date": "2026-12-29",
-          "stars": 4995
+          "stars": 18978
         },
         {
           "date": "2026-12-30",
-          "stars": 4995
+          "stars": 18977
         },
         {
           "date": "2026-12-31",
-          "stars": 4997
+          "stars": 18977
         },
         {
           "date": "2027-01-01",
-          "stars": 4996
+          "stars": 18975
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 18974
         }
       ],
       "stars7d": 3
-    },
-    {
-      "id": "1026850533",
-      "name": "ryanfrigo/kalshi-ai-trading-bot",
-      "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
-      "description": "A Kalshi trading bot and the tools to build your own: API and WebSocket clients, risk governor, guarded orders, paper trading, edge measurement, CLI and MCP server.",
-      "stars": 692,
-      "createdAt": "2025-07-26T18:41:32Z",
-      "updatedAt": "2026-12-29T19:59:23Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 664
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 665
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 666
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 666
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 667
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 666
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 666
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 667
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 669
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 672
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 673
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 673
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 673
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 673
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 675
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 677
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 678
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 682
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 682
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 682
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 682
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 683
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 687
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 688
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 689
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 689
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 690
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 690
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 690
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 690
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 690
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 691
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 691
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 692
-        }
-      ],
-      "stars7d": 2
-    },
-    {
-      "id": "1084384666",
-      "name": "NVIDIA-AI-Blueprints/portfolio-optimization",
-      "url": "https://github.com/NVIDIA-AI-Blueprints/portfolio-optimization",
-      "description": "Powered by NVIDIA cuOpt: a GPU-accelerated portfolio optimization toolkit for building, backtesting, and scaling Mean-CVaR and Mean-Variance investment workflows with CUDA-X Data Science.",
-      "stars": 524,
-      "createdAt": "2025-10-27T15:57:05Z",
-      "updatedAt": "2026-12-15T21:53:00Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 511
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 511
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 511
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 512
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 512
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 514
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 516
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 516
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 516
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 516
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 516
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 517
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 517
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 519
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 520
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 521
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 521
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 521
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 522
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 522
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 522
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 522
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 522
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 523
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 523
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 523
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 523
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 523
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 524
-        }
-      ],
-      "stars7d": 2
-    },
-    {
-      "id": "766174549",
-      "name": "FinancialComputingUCL/LOBFrame",
-      "url": "https://github.com/FinancialComputingUCL/LOBFrame",
-      "description": "LOBFrame is a novel, open-source code base which presents a renewed way to process large-scale Limit Order Book (LOB) data.",
-      "stars": 276,
-      "createdAt": "2024-03-02T14:43:44Z",
-      "updatedAt": "2026-11-17T09:32:04Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 266
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 266
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 266
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 267
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 268
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 269
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 269
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 271
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 272
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 272
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 272
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 272
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 272
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 273
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 274
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 276
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 276
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 276
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 276
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 276
-        }
-      ],
-      "stars7d": 2
-    },
-    {
-      "id": "344949361",
-      "name": "Mathieu2301/TickWire",
-      "url": "https://github.com/Mathieu2301/TickWire",
-      "description": "Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.",
-      "stars": 6200,
-      "createdAt": "2021-03-05T22:24:02Z",
-      "updatedAt": "2026-12-22T17:31:32Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5956
-        },
-        {
-          "date": "2026-11-28",
-          "stars": 5965
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 5973
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 5981
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 5987
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 5990
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 5992
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 5995
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 6003
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 6017
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 6151
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 6156
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 6159
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 6160
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 6162
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 6163
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 6165
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 6166
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 6165
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 6165
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 6187
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 6191
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 6197
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 6197
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 6198
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 6197
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 6199
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 6200
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 6200
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 6200
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 6201
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 6199
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 6200
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 6200
-        }
-      ],
-      "stars7d": 1
     },
     {
       "id": "103791045",
       "name": "CryptoSignal/Crypto-Signal",
       "url": "https://github.com/CryptoSignal/Crypto-Signal",
       "description": "Github.com/CryptoSignal - Trading & Technical Analysis Bot - 4,100+ stars, 1,100+ forks",
-      "stars": 5674,
+      "stars": 5675,
       "createdAt": "2017-09-16T23:49:24Z",
       "updatedAt": "2024-07-07T15:33:11Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 5668
-        },
         {
           "date": "2026-11-28",
           "stars": 5667
@@ -16718,154 +15936,750 @@
         {
           "date": "2027-01-01",
           "stars": 5674
-        }
-      ],
-      "stars7d": 1
-    },
-    {
-      "id": "237742797",
-      "name": "jankrepl/deepdow",
-      "url": "https://github.com/jankrepl/deepdow",
-      "description": "Portfolio optimization with deep learning.",
-      "stars": 1207,
-      "createdAt": "2020-02-02T08:46:33Z",
-      "updatedAt": "2024-01-24T15:56:49Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 1203
         },
         {
+          "date": "2027-01-02",
+          "stars": 5675
+        }
+      ],
+      "stars7d": 3
+    },
+    {
+      "id": "170544934",
+      "name": "hudson-and-thames/mlfinlab",
+      "url": "https://github.com/hudson-and-thames/mlfinlab",
+      "description": "MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools.",
+      "stars": 4996,
+      "createdAt": "2019-02-13T16:57:25Z",
+      "updatedAt": "2023-10-02T03:05:19Z",
+      "history": [
+        {
           "date": "2026-11-28",
-          "stars": 1203
+          "stars": 4980
         },
         {
           "date": "2026-11-29",
-          "stars": 1203
+          "stars": 4979
         },
         {
           "date": "2026-11-30",
-          "stars": 1203
+          "stars": 4981
         },
         {
           "date": "2026-12-02",
-          "stars": 1203
+          "stars": 4983
         },
         {
           "date": "2026-12-03",
-          "stars": 1203
+          "stars": 4984
         },
         {
           "date": "2026-12-04",
-          "stars": 1203
+          "stars": 4984
         },
         {
           "date": "2026-12-05",
-          "stars": 1204
+          "stars": 4983
         },
         {
           "date": "2026-12-06",
-          "stars": 1204
+          "stars": 4983
         },
         {
           "date": "2026-12-07",
-          "stars": 1204
+          "stars": 4985
         },
         {
           "date": "2026-12-08",
-          "stars": 1205
+          "stars": 4985
         },
         {
           "date": "2026-12-09",
-          "stars": 1205
+          "stars": 4986
         },
         {
           "date": "2026-12-10",
-          "stars": 1205
+          "stars": 4986
         },
         {
           "date": "2026-12-11",
-          "stars": 1205
+          "stars": 4986
         },
         {
           "date": "2026-12-12",
-          "stars": 1205
+          "stars": 4985
         },
         {
           "date": "2026-12-13",
-          "stars": 1205
+          "stars": 4987
         },
         {
           "date": "2026-12-14",
-          "stars": 1206
+          "stars": 4988
         },
         {
           "date": "2026-12-16",
-          "stars": 1206
+          "stars": 4987
         },
         {
           "date": "2026-12-17",
-          "stars": 1206
+          "stars": 4987
         },
         {
           "date": "2026-12-18",
-          "stars": 1206
+          "stars": 4988
         },
         {
           "date": "2026-12-19",
-          "stars": 1206
+          "stars": 4989
         },
         {
           "date": "2026-12-20",
-          "stars": 1207
+          "stars": 4989
         },
         {
           "date": "2026-12-21",
-          "stars": 1207
+          "stars": 4990
         },
         {
           "date": "2026-12-22",
-          "stars": 1207
+          "stars": 4991
         },
         {
           "date": "2026-12-23",
-          "stars": 1206
+          "stars": 4992
         },
         {
           "date": "2026-12-24",
-          "stars": 1206
+          "stars": 4992
         },
         {
           "date": "2026-12-25",
-          "stars": 1206
+          "stars": 4993
         },
         {
           "date": "2026-12-26",
-          "stars": 1207
+          "stars": 4993
         },
         {
           "date": "2026-12-27",
-          "stars": 1207
+          "stars": 4994
         },
         {
           "date": "2026-12-28",
-          "stars": 1207
+          "stars": 4995
         },
         {
           "date": "2026-12-29",
-          "stars": 1207
+          "stars": 4995
         },
         {
           "date": "2026-12-30",
-          "stars": 1208
+          "stars": 4995
         },
         {
           "date": "2026-12-31",
-          "stars": 1208
+          "stars": 4997
         },
         {
           "date": "2027-01-01",
-          "stars": 1207
+          "stars": 4996
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 4996
+        }
+      ],
+      "stars7d": 3
+    },
+    {
+      "id": "1026850533",
+      "name": "ryanfrigo/kalshi-ai-trading-bot",
+      "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
+      "description": "A Kalshi trading bot and the tools to build your own: API and WebSocket clients, risk governor, guarded orders, paper trading, edge measurement, CLI and MCP server.",
+      "stars": 693,
+      "createdAt": "2025-07-26T18:41:32Z",
+      "updatedAt": "2026-12-29T19:59:23Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 665
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 666
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 666
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 667
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 666
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 666
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 667
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 669
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 672
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 673
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 673
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 673
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 673
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 675
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 677
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 678
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 682
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 682
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 682
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 682
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 683
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 687
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 688
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 689
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 689
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 690
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 690
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 690
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 690
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 690
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 691
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 691
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 692
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 693
+        }
+      ],
+      "stars7d": 3
+    },
+    {
+      "id": "1084384666",
+      "name": "NVIDIA-AI-Blueprints/portfolio-optimization",
+      "url": "https://github.com/NVIDIA-AI-Blueprints/portfolio-optimization",
+      "description": "Powered by NVIDIA cuOpt: a GPU-accelerated portfolio optimization toolkit for building, backtesting, and scaling Mean-CVaR and Mean-Variance investment workflows with CUDA-X Data Science.",
+      "stars": 524,
+      "createdAt": "2025-10-27T15:57:05Z",
+      "updatedAt": "2026-12-15T21:53:00Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 511
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 511
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 512
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 512
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 514
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 516
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 516
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 516
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 516
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 516
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 517
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 517
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 519
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 520
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 521
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 521
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 521
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 522
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 522
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 522
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 522
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 522
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 523
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 523
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 523
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 523
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 523
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 524
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 524
+        }
+      ],
+      "stars7d": 2
+    },
+    {
+      "id": "766174549",
+      "name": "FinancialComputingUCL/LOBFrame",
+      "url": "https://github.com/FinancialComputingUCL/LOBFrame",
+      "description": "LOBFrame is a novel, open-source code base which presents a renewed way to process large-scale Limit Order Book (LOB) data.",
+      "stars": 276,
+      "createdAt": "2024-03-02T14:43:44Z",
+      "updatedAt": "2026-11-17T09:32:04Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 266
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 266
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 267
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 268
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 269
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 269
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 271
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 272
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 272
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 272
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 272
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 272
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 273
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 274
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 276
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 276
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 276
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 276
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 276
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 276
+        }
+      ],
+      "stars7d": 2
+    },
+    {
+      "id": "344949361",
+      "name": "Mathieu2301/TickWire",
+      "url": "https://github.com/Mathieu2301/TickWire",
+      "description": "Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.",
+      "stars": 6201,
+      "createdAt": "2021-03-05T22:24:02Z",
+      "updatedAt": "2026-12-22T17:31:32Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 5965
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 5973
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 5981
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 5987
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 5990
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 5992
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 5995
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 6003
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 6017
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 6151
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 6156
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 6159
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 6160
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 6162
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 6163
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 6165
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 6166
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 6165
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 6165
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 6187
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 6191
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 6197
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 6197
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 6198
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 6197
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 6199
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 6200
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 6200
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 6200
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 6201
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6199
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 6200
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 6200
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 6201
         }
       ],
       "stars7d": 1
@@ -16880,10 +16694,6 @@
       "updatedAt": "2025-09-14T01:21:40Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 1086
-        },
-        {
           "date": "2026-11-28",
           "stars": 1086
         },
@@ -17014,6 +16824,10 @@
         {
           "date": "2027-01-01",
           "stars": 1088
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1088
         }
       ],
       "stars7d": 1
@@ -17027,10 +16841,6 @@
       "createdAt": "2018-08-05T02:13:21Z",
       "updatedAt": "2018-10-01T11:25:53Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 434
-        },
         {
           "date": "2026-11-28",
           "stars": 434
@@ -17162,9 +16972,161 @@
         {
           "date": "2027-01-01",
           "stars": 435
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 435
         }
       ],
       "stars7d": 1
+    },
+    {
+      "id": "237742797",
+      "name": "jankrepl/deepdow",
+      "url": "https://github.com/jankrepl/deepdow",
+      "description": "Portfolio optimization with deep learning.",
+      "stars": 1207,
+      "createdAt": "2020-02-02T08:46:33Z",
+      "updatedAt": "2024-01-24T15:56:49Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 1203
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 1203
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1203
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 1203
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 1203
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 1203
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 1204
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 1204
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 1204
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 1205
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 1206
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 1207
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1208
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 1208
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 1207
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1207
+        }
+      ],
+      "stars7d": 0
     },
     {
       "id": "141877897",
@@ -17175,10 +17137,6 @@
       "createdAt": "2018-07-22T08:14:46Z",
       "updatedAt": "2026-07-03T09:11:31Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 1137
-        },
         {
           "date": "2026-11-28",
           "stars": 1138
@@ -17310,6 +17268,10 @@
         {
           "date": "2027-01-01",
           "stars": 1138
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1138
         }
       ],
       "stars7d": 0
@@ -17321,12 +17283,8 @@
       "description": "Helps you with managing your investments",
       "stars": 553,
       "createdAt": "2018-10-05T20:06:03Z",
-      "updatedAt": "2026-12-31T15:22:29Z",
+      "updatedAt": "2027-01-01T11:33:32Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 553
-        },
         {
           "date": "2026-11-28",
           "stars": 553
@@ -17457,6 +17415,10 @@
         },
         {
           "date": "2027-01-01",
+          "stars": 553
+        },
+        {
+          "date": "2027-01-02",
           "stars": 553
         }
       ],
@@ -17472,10 +17434,6 @@
       "updatedAt": "2020-12-25T02:44:04Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 412
-        },
-        {
           "date": "2026-11-28",
           "stars": 412
         },
@@ -17605,6 +17563,10 @@
         },
         {
           "date": "2027-01-01",
+          "stars": 415
+        },
+        {
+          "date": "2027-01-02",
           "stars": 415
         }
       ],
@@ -17620,10 +17582,6 @@
       "updatedAt": "2024-02-27T21:38:36Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 375
-        },
-        {
           "date": "2026-11-28",
           "stars": 375
         },
@@ -17753,6 +17711,10 @@
         },
         {
           "date": "2027-01-01",
+          "stars": 375
+        },
+        {
+          "date": "2027-01-02",
           "stars": 375
         }
       ],
@@ -17768,10 +17730,6 @@
       "updatedAt": "2026-08-31T13:51:54Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 327
-        },
-        {
           "date": "2026-11-28",
           "stars": 327
         },
@@ -17866,6 +17824,10 @@
         {
           "date": "2027-01-01",
           "stars": 327
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 327
         }
       ],
       "stars7d": 0
@@ -17879,10 +17841,6 @@
       "createdAt": "2019-12-17T05:31:18Z",
       "updatedAt": "2026-12-22T08:28:45Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 315
-        },
         {
           "date": "2026-11-28",
           "stars": 315
@@ -18014,6 +17972,10 @@
         {
           "date": "2027-01-01",
           "stars": 317
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 317
         }
       ],
       "stars7d": 0
@@ -18027,10 +17989,6 @@
       "createdAt": "2019-10-11T18:13:38Z",
       "updatedAt": "2024-07-25T10:57:09Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 216
-        },
         {
           "date": "2026-11-28",
           "stars": 216
@@ -18162,6 +18120,10 @@
         {
           "date": "2027-01-01",
           "stars": 216
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 216
         }
       ],
       "stars7d": 0
@@ -18175,10 +18137,6 @@
       "createdAt": "2016-07-21T05:14:14Z",
       "updatedAt": "2022-08-27T20:48:46Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 2376
-        },
         {
           "date": "2026-11-28",
           "stars": 2377
@@ -18310,154 +18268,10 @@
         {
           "date": "2027-01-01",
           "stars": 2388
-        }
-      ],
-      "stars7d": -1
-    },
-    {
-      "id": "196379842",
-      "name": "firmai/machine-learning-asset-management",
-      "url": "https://github.com/firmai/machine-learning-asset-management",
-      "description": "Machine Learning in Asset Management (by @firmai)",
-      "stars": 1754,
-      "createdAt": "2019-07-11T11:16:56Z",
-      "updatedAt": "2021-12-17T07:17:49Z",
-      "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 1756
         },
         {
-          "date": "2026-11-28",
-          "stars": 1756
-        },
-        {
-          "date": "2026-11-29",
-          "stars": 1756
-        },
-        {
-          "date": "2026-11-30",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-02",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-03",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-04",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-05",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-06",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-07",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-08",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-09",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-10",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-11",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-12",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-13",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-14",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-16",
-          "stars": 1756
-        },
-        {
-          "date": "2026-12-17",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-18",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-19",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-20",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-21",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-22",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-23",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-24",
-          "stars": 1754
-        },
-        {
-          "date": "2026-12-25",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-26",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-27",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-28",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-29",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-30",
-          "stars": 1755
-        },
-        {
-          "date": "2026-12-31",
-          "stars": 1754
-        },
-        {
-          "date": "2027-01-01",
-          "stars": 1754
+          "date": "2027-01-02",
+          "stars": 2388
         }
       ],
       "stars7d": -1
@@ -18472,10 +18286,6 @@
       "updatedAt": "2026-05-19T00:16:37Z",
       "history": [
         {
-          "date": "2026-11-27",
-          "stars": 539
-        },
-        {
           "date": "2026-11-28",
           "stars": 540
         },
@@ -18606,6 +18416,10 @@
         {
           "date": "2027-01-01",
           "stars": 542
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 542
         }
       ],
       "stars7d": -1
@@ -18619,10 +18433,6 @@
       "createdAt": "2016-09-27T03:02:46Z",
       "updatedAt": "2026-01-12T12:56:23Z",
       "history": [
-        {
-          "date": "2026-11-27",
-          "stars": 2236
-        },
         {
           "date": "2026-11-28",
           "stars": 2237
@@ -18754,6 +18564,158 @@
         {
           "date": "2027-01-01",
           "stars": 2249
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 2249
+        }
+      ],
+      "stars7d": -2
+    },
+    {
+      "id": "196379842",
+      "name": "firmai/machine-learning-asset-management",
+      "url": "https://github.com/firmai/machine-learning-asset-management",
+      "description": "Machine Learning in Asset Management (by @firmai)",
+      "stars": 1753,
+      "createdAt": "2019-07-11T11:16:56Z",
+      "updatedAt": "2021-12-17T07:17:49Z",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "stars": 1756
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 1756
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 1756
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 1754
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1755
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 1754
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 1754
+        },
+        {
+          "date": "2027-01-02",
+          "stars": 1753
         }
       ],
       "stars7d": -2
@@ -19398,6 +19360,62 @@
         {
           "date": "2026-12-14",
           "stars": 458
+        }
+      ],
+      "stars7d": null
+    },
+    {
+      "id": "1502314263",
+      "name": "nekt0/free-trading-apis",
+      "url": "https://github.com/nekt0/free-trading-apis",
+      "description": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjustable risk and export bot prompts with MCP.",
+      "stars": 433,
+      "createdAt": "2026-12-18T16:54:16Z",
+      "updatedAt": "2026-12-24T22:21:26Z",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "stars": 268
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 282
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 289
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 295
+        },
+        {
+          "date": "2026-12-26",
+          "stars": 325
+        },
+        {
+          "date": "2026-12-27",
+          "stars": 384
+        },
+        {
+          "date": "2026-12-28",
+          "stars": 407
+        },
+        {
+          "date": "2026-12-29",
+          "stars": 422
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 427
+        },
+        {
+          "date": "2026-12-31",
+          "stars": 430
+        },
+        {
+          "date": "2027-01-01",
+          "stars": 433
         }
       ],
       "stars7d": null
@@ -20063,9 +20081,9 @@
       "error": "HTTP Error 403: Forbidden"
     }
   ],
-  "lastVerificationAt": "2027-01-01T07:00:31.483990+00:00",
+  "lastVerificationAt": "2027-01-02T06:28:52.057014+00:00",
   "verificationRun": {
-    "completedAt": "2027-01-01T07:00:31.483990+00:00",
+    "completedAt": "2027-01-02T06:28:52.057014+00:00",
     "candidateCount": 0,
     "verifiedNewCount": 0,
     "verifiedExistingCount": 0,
